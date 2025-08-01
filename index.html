@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reclutamiento Familia SMYHELL</title>
+    <meta name="description" content="Página de reclutamiento de la familia SMYHELL. Únete a nosotros y demuestra tu valía.">
+    <link rel="icon" href="images/logo.png" type="image/png">
+
+    <!-- LIBRERÍAS EXTERNAS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- ESTILOS PERSONALIZADOS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-white">
+
+    <!-- FONDO DE VIDEO -->
+    <div class="video-background-container">
+        <video autoplay muted loop playsinline id="background-video">
+            <source src="images/sparks.mp4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- SECCIÓN DE ENCABEZADO (HERO) - DISEÑO CENTRADO Y PULIDO -->
+    <header class="h-screen relative flex flex-col items-center justify-center text-center p-4">
+        <div class="reveal z-10">
+            <!-- Logo principal -->
+            <img src="images/logo.png" alt="Logo Smyhell Producciones" class="mx-auto mb-10 w-48 sm:w-56 md:w-64">
+            
+            <h1 class="font-cinzel text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-extrabold tracking-wider title-glow flicker-text">SMYHELL</h1>
+            
+            <p class="mt-4 text-base sm:text-lg md:text-xl max-w-2xl text-gray-300">Forjados en la oscuridad, unidos por la sangre. Buscamos almas valientes para unirse a nuestro infierno.</p>
+            
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
+                <button data-modal-target="#modal-requisitos" class="btn-inferno"><span>Ver Requisitos</span></button>
+                <button data-modal-target="#modal-contacto" class="btn-inferno"><span>Contacto</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-black/50 text-center p-6 relative z-10">
+        <p class="text-gray-600">© 2025 SMYHELL PRODUCCIONES. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- MODAL DE REQUISITOS -->
+    <div id="modal-requisitos" class="modal fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="modal-bg-overlay absolute inset-0" data-modal-close></div>
+        <div class="modal-content relative w-full max-w-4xl max-h-[90vh] overflow-y-auto p-6 md:p-8"><button class="modal-close-btn" data-modal-close>×</button><div class="text-center mb-8"><h2 class="font-cinzel text-3xl md:text-4xl font-bold text-red-500 uppercase tracking-widest">Reglas de la Familia</h2><p class="text-gray-400 mt-2">Nuestro código de conducta.</p></div><div class="grid grid-cols-1 md:grid-cols-2 gap-5"><div class="rule-card"><div class="rule-number">1</div><div><h3>Edad Mínima: 16+</h3><p>Para un ambiente más maduro, pedimos que todos los miembros tengan al menos 16 años.</p></div></div><div class="rule-card"><div class="rule-number">2</div><div><h3>Respeto Siempre</h3><p>Aquí nadie está por encima de nadie. Trato sin insultos, acoso o malas vibras.</p></div></div><div class="rule-card"><div class="rule-number">3</div><div><h3>Nada de Problemas ni Chismes</h3><p>Evitemos peleas o conflictos. Prohibido crear o participar en dramas o rumores.</p></div></div><div class="rule-card"><div class="rule-number">4</div><div><h3>Respeta a los Líderes</h3><p>Los líderes y moderadores están para ayudar y su palabra se respeta.</p></div></div><div class="rule-card"><div class="rule-number">5</div><div><h3>Nada de Spam</h3><p>Evitemos el spam. ¡Queremos que el chat sea cómodo para todos!</p></div></div><div class="rule-card"><div class="rule-number">6</div><div><h3>Seamos Activos</h3><p>No hace falta estar todo el día, pero sí participar. Si te ausentas, avísanos.</p></div></div><div class="rule-card"><div class="rule-number">7</div><div><h3>User con "SHP"</h3><p>Tu nombre de Roblox debe incluir las iniciales. Ejemplo: SHP_TuNombre.</p></div></div><div class="rule-card"><div class="rule-number">8</div><div><h3>Participa en Eventos</h3><p>Cuando haya vs, prácticas o eventos, ¡súmate! La participación es clave.</p></div></div></div></div>
+    </div>
+
+    <!-- MODAL DE CONTACTO -->
+    <div id="modal-contacto" class="modal fixed inset-0 z-50 flex items-center justify-center p-4">
+        <div class="modal-bg-overlay absolute inset-0" data-modal-close></div>
+        <div class="modal-content relative w-full max-w-5xl max-h-[90vh] overflow-y-auto p-6 md:p-8">
+            <button class="modal-close-btn" data-modal-close>×</button>
+            <div class="text-center mb-10">
+                <!-- Logo dentro del modal de contacto -->
+                <img src="images/logo.png" alt="Smyhell Producciones" class="w-12 h-12 inline-block mr-3 opacity-50">
+                <h2 class="font-cinzel text-3xl md:text-4xl font-bold text-red-500 uppercase tracking-widest inline-block align-middle">Contacta a los Reclutadores</h2>
+                <p class="text-gray-400 mt-2">¿Listo para unirte? Habla con uno de ellos.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><div class="recruiter-card"><img src="images/reclutador1.jpg" alt="Foto del Reclutador 1"><div class="recruiter-info"><h3>Líder de la Familia</h3><p>Líder de la Familia</p><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></div></div><div class="recruiter-card"><img src="images/reclutador2.jpg" alt="Foto del Reclutador 2"><div class="recruiter-info"><h3>Reclutador Dos</h3><p>Co-Líder</p><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></div></div><div class="recruiter-card"><img src="images/reclutador3.jpg" alt="Foto del Reclutador 3"><div class="recruiter-info"><h3>Reclutador Tres</h3><p>Moderador</p><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></div></div></div>
+        </div>
+    </div>
+    
+    <!-- SCRIPTS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
